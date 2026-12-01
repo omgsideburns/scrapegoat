@@ -1,6 +1,6 @@
 ## Raspberry Pi Devices
 
-These are the prices at MicroCenter as of Nov 30 2026
+These are the prices at MicroCenter as of Dec 1 2026
 
 ### Raspberry Pi Boards
 

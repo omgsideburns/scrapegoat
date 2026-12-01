@@ -1,6 +1,6 @@
 ## Raspberry Pi Devices
 
-These are the prices at MicroCenter as of Nov 30 2026
+These are the prices at MicroCenter as of Dec 1 2026
 
 ### Raspberry Pi Boards
 
@@ -133,9 +133,10 @@ Key: *price* = in-store only / pickup.
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/608177/raspberry-pi-micro-hdmi-to-standard-hdmi-(a-m),-1m-cable)|Raspberry Pi Micro-HDMI to Standard HDMI (A/M), 1m cable|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/653129/raspberry-pi-pico-w-microcontroller)|Raspberry Pi Pico W|
 |*$9.99*|Buy In Store|[Link](https://www.microcenter.com/product/627907/raspberry-pi-ceramic-mug)|Raspberry Pi Ceramic Mug|
+|*$9.99*|Buy In Store|[Link](https://www.microcenter.com/product/704857/raspberry-pi-zero-(v13))|Raspberry Pi Zero (V1.3)|
 |$11.99|In Stock|[Link](https://www.microcenter.com/product/663804/raspberry-pi-debug-probe)|Raspberry Pi Debug Probe|
-|$14.99|In Stock|[Link](https://www.microcenter.com/product/683363/raspberry-pi-usb-30-hub-usb-c)|Raspberry Pi USB 3.0 Hub USB C|
 |*$14.99*|Buy In Store|[Link](https://www.microcenter.com/product/697844/raspberry-pi-m2-hat-(compact))|Raspberry Pi M.2 HAT+ (Compact)|
+|$14.99|In Stock|[Link](https://www.microcenter.com/product/683363/raspberry-pi-usb-30-hub-usb-c)|Raspberry Pi USB 3.0 Hub USB C|
 |$16.99|In Stock|[Link](https://www.microcenter.com/product/613557/raspberry-pi-official-usb-keyboard-with-usb-hub-black-gray)|Raspberry Pi Official USB Keyboard with USB Hub - Black/Gray|
 |$16.99|In Stock|[Link](https://www.microcenter.com/product/613557/raspberry-pi-official-usb-keyboard-with-usb-hub-black-gray)|Raspberry Pi Official USB Keyboard with USB Hub - Black/Gray|
 |$16.99|In Stock|[Link](https://www.microcenter.com/product/613556/raspberry-pi-official-usb-keyboard-with-usb-hub-red-white)|Raspberry Pi Official USB Keyboard with USB Hub - Red/White|
@@ -149,4 +150,3 @@ Key: *price* = in-store only / pickup.
 |$69.99|In Stock|[Link](https://www.microcenter.com/product/687346/raspberry-pi-ai-hat-plus-13-tops)|Raspberry Pi AI Hat Plus 13 TOPS|
 |$109.99|In Stock|[Link](https://www.microcenter.com/product/687348/raspberry-pi-ai-hat-26-tops)|Raspberry Pi AI Hat 26 Tops|
 |$188.99|In Stock|[Link](https://www.microcenter.com/product/705302/raspberry-pi-ai-hat-2)|Raspberry Pi AI HAT 2|
-|~~$993949.00~~|Out of Stock|[Link](https://www.microcenter.com/product/704857/raspberry-pi-zero-(v13))|Raspberry Pi Zero (V1.3)|

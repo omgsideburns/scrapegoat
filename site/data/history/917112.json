@@ -79,6 +79,12 @@
       "price": 429.99,
       "is_sale": false,
       "is_low": false
+    },
+    {
+      "date": "2026-12-01",
+      "price": 429.99,
+      "is_sale": false,
+      "is_low": false
     }
   ]
 }
