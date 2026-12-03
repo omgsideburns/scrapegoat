@@ -1,6 +1,6 @@
 ## Raspberry Pi Devices
 
-These are the prices at MicroCenter as of Dec 1 2026
+These are the prices at MicroCenter as of Dec 3 2026
 
 ### Raspberry Pi Boards
 
@@ -97,7 +97,7 @@ Key: *price* = in-store only / pickup.
 |-:|:-|:-:|:-|
 |$54.99|In Stock|[Link](https://www.microcenter.com/product/697845/raspberry-pi-touch-display-2-(5-portrait))|Raspberry Pi Touch Display 2 (5" Portrait)|
 |$59.99|In Stock|[Link](https://www.microcenter.com/product/689848/raspberry-pi-7-pi-touchscreen-lcd-display)|Raspberry Pi 7" Pi Touchscreen LCD Display|
-|$99.99|In Stock|[Link](https://www.microcenter.com/product/687338/raspberry-pi-touch-display-2)|Raspberry Pi Touch Display 2|
+|*$99.99*|Buy In Store|[Link](https://www.microcenter.com/product/687338/raspberry-pi-touch-display-2)|Raspberry Pi Touch Display 2|
 |$99.99|In Stock|[Link](https://www.microcenter.com/product/713400/raspberry-pi-raspberry-pi-touch-display-2-101)|Raspberry Pi Raspberry Pi Touch Display 2 10.1"|
 |$99.99|In Stock|[Link](https://www.microcenter.com/product/687351/raspberry-pi-156-in-full-hd-ips-monitor)|Raspberry Pi 15.6 in Full HD IPS Monitor|
 
