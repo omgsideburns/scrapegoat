@@ -196,12 +196,12 @@
     "name":"Raspberry Pi 500 Kit"
   },
   {
-    "sku":"917096",
-    "name":"Raspberry Pi 500 PLUS"
-  },
-  {
     "sku":"917112",
     "name":"Raspberry Pi 500 PLUS Kit"
+  },
+  {
+    "sku":"917096",
+    "name":"Raspberry Pi 500 PLUS;  16GB LPDDR4X RAM;  256GB SSD;  WiFi 5 + Bluetooth 5 LE;  USB C Power Required"
   },
   {
     "sku":"773655",

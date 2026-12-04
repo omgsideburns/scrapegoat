@@ -1,6 +1,6 @@
 {
   "sku": "917096",
-  "name": "Raspberry Pi 500 PLUS",
+  "name": "Raspberry Pi 500 PLUS;  16GB LPDDR4X RAM;  256GB SSD;  WiFi 5 + Bluetooth 5 LE;  USB C Power Required",
   "series": [
     {
       "date": "2025-10-13",
@@ -88,6 +88,12 @@
     },
     {
       "date": "2026-12-03",
+      "price": 279.99,
+      "is_sale": true,
+      "is_low": false
+    },
+    {
+      "date": "2026-12-04",
       "price": 279.99,
       "is_sale": true,
       "is_low": false
