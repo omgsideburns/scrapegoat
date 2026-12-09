@@ -1,6 +1,6 @@
 ## Raspberry Pi Devices
 
-These are the prices at MicroCenter as of Dec 8 2026
+These are the prices at MicroCenter as of Dec 9 2026
 
 ### Raspberry Pi Boards
 
@@ -24,7 +24,7 @@ Key: *price* = in-store only / pickup.
 |12.5W||$7.99|[Link](https://www.microcenter.com/product/643086/raspberry-pi-125-watt-power-supply)|Raspberry Pi 12.5 Watt Power Supply|
 |27W|USB-C|$11.99|[Link](https://www.microcenter.com/product/671927/raspberry-pi-27w-usb-c-psu-black)|Raspberry Pi 27W USB-C PSU - Black|
 |27W|USB-C|*$11.99*|[Link](https://www.microcenter.com/product/671926/raspberry-pi-27w-usb-c-psu-white)|Raspberry Pi 27W USB-C PSU - White|
-|15W||$7.99|[Link](https://www.microcenter.com/product/608170/raspberry-pi-4-official-15w-power-supply-us-black)|Raspberry Pi 4 Official 15W Power Supply US - Black<br>5.1V / 3.0A DC output<br>96-264Vac operating input range<br>…|
+|15W||*$7.99*|[Link](https://www.microcenter.com/product/608170/raspberry-pi-4-official-15w-power-supply-us-black)|Raspberry Pi 4 Official 15W Power Supply US - Black<br>5.1V / 3.0A DC output<br>96-264Vac operating input range<br>…|
 |15W||$7.99|[Link](https://www.microcenter.com/product/608169/raspberry-pi-4-official-15w-power-supply-us-white)|Raspberry Pi 4 Official 15W Power Supply US - White<br>5.1V / 3.0A DC output<br>96-264Vac operating input range<br>…|
 |45W|USB-C|$14.99|[Link](https://www.microcenter.com/product/692335/raspberry-pi-45w-usb-c-power-supply)|Raspberry Pi 45W USB-C Power Supply|
 ||RJ45 PoE|$25.99|[Link](https://www.microcenter.com/product/688720/raspberry-pi-poe-for-pi-3b-and-4)|Raspberry Pi POE for Pi 3B+ and 4|
@@ -41,7 +41,7 @@ Key: *price* = in-store only / pickup.
 |*$4.99*|Buy In Store|[Link](https://www.microcenter.com/product/692333/raspberry-pi-pico-2-with-header)|Raspberry Pi Pico 2 with Header<br>Dual ARM Cortex M33 Processor<br>520KB RAM|
 |*$5.99*|Buy In Store|[Link](https://www.microcenter.com/product/650109/raspberry-pi-pico-wh-pico-wireless-with-headers-soldered)|Raspberry Pi Pico WH - Pico Wireless with Headers Soldered<br>RP2040 32-bit Cortex M0+ Dual Core Processor<br>264KB RAM|
 |*$5.99*|Buy In Store|[Link](https://www.microcenter.com/product/687384/raspberry-pi-pico-2-w)|Raspberry Pi Pico 2 W|
-|*$6.99*|Buy In Store|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
+|$6.99|In Stock|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/653129/raspberry-pi-pico-w-microcontroller)|Raspberry Pi Pico W|
 
 ### Raspberry Pi 400/500 Kits
@@ -61,7 +61,6 @@ Key: *price* = in-store only / pickup.
 |Price|Stock|Link|Description|
 |-:|:-|:-:|:-|
 |$18.99|In Stock|[Link](https://www.microcenter.com/product/662034/raspberry-pi-camera-lens-5mp-25mm)|Raspberry Pi Camera Lens 5MP 25MM|
-|$33.99|In Stock|[Link](https://www.microcenter.com/product/662016/raspberry-pi-camera-3)|Raspberry Pi Camera 3|
 |*$34.99*|Buy In Store|[Link](https://www.microcenter.com/product/662018/raspberry-pi-camera-3-wide)|Raspberry Pi Camera 3 Wide|
 |$34.99|In Stock|[Link](https://www.microcenter.com/product/662019/raspberry-pi-camera-3-wide-noir)|Raspberry Pi Camera 3 Wide NoIR|
 |*$49.99*|Buy In Store|[Link](https://www.microcenter.com/product/662020/raspberry-pi-hq-camera-m12-mount)|Raspberry Pi HQ Camera - M12 Mount|
@@ -71,6 +70,7 @@ Key: *price* = in-store only / pickup.
 |*$78.99*|Buy In Store|[Link](https://www.microcenter.com/product/621304/raspberry-pi-16mm-telephoto-lens-for-hq-camera)|Raspberry Pi 16mm Telephoto Lens for HQ Camera<br>16mm Focal length<br>F1.4 - 16 Aperture|
 |*$78.99*|Buy In Store|[Link](https://www.microcenter.com/product/621304/raspberry-pi-16mm-telephoto-lens-for-hq-camera)|Raspberry Pi 16mm Telephoto Lens for HQ Camera<br>16mm Focal length<br>F1.4 - 16 Aperture|
 |~~$531905.00~~|Out of Stock|[Link](https://www.microcenter.com/product/662017/raspberry-pi-camera-3-noir)|Raspberry Pi Camera 3 NoIR|
+|~~$531954.00~~|Out of Stock|[Link](https://www.microcenter.com/product/662016/raspberry-pi-camera-3)|Raspberry Pi Camera 3|
 
 ### Cases
 
@@ -97,7 +97,7 @@ Key: *price* = in-store only / pickup.
 |-:|:-|:-:|:-|
 |$54.99|In Stock|[Link](https://www.microcenter.com/product/697845/raspberry-pi-touch-display-2-(5-portrait))|Raspberry Pi Touch Display 2 (5" Portrait)|
 |$59.99|In Stock|[Link](https://www.microcenter.com/product/689848/raspberry-pi-7-pi-touchscreen-lcd-display)|Raspberry Pi 7" Pi Touchscreen LCD Display|
-|$99.99|In Stock|[Link](https://www.microcenter.com/product/687338/raspberry-pi-touch-display-2)|Raspberry Pi Touch Display 2|
+|*$99.99*|Buy In Store|[Link](https://www.microcenter.com/product/687338/raspberry-pi-touch-display-2)|Raspberry Pi Touch Display 2|
 |$99.99|In Stock|[Link](https://www.microcenter.com/product/713400/raspberry-pi-raspberry-pi-touch-display-2-101)|Raspberry Pi Raspberry Pi Touch Display 2 10.1"|
 |$99.99|In Stock|[Link](https://www.microcenter.com/product/687351/raspberry-pi-156-in-full-hd-ips-monitor)|Raspberry Pi 15.6 in Full HD IPS Monitor|
 
@@ -123,7 +123,7 @@ Key: *price* = in-store only / pickup.
 |*$4.99*|Buy In Store|[Link](https://www.microcenter.com/product/650108/raspberry-pi-pico-w)|Raspberry Pi Pico W<br>RP2040 32-bit Cortex M0+ Dual Core Processor<br>264KB RAM|
 |*$4.99*|Buy In Store|[Link](https://www.microcenter.com/product/692333/raspberry-pi-pico-2-with-header)|Raspberry Pi Pico 2 with Header<br>Dual ARM Cortex M33 Processor<br>520KB RAM|
 |*$5.99*|Buy In Store|[Link](https://www.microcenter.com/product/687384/raspberry-pi-pico-2-w)|Raspberry Pi Pico 2 W|
-|*$6.99*|Buy In Store|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
+|$6.99|In Stock|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
 |$6.99|In Stock|[Link](https://www.microcenter.com/product/690851/raspberry-pi-micro-hdmi-male-to-hdmi-female-adapter-(23cm)-white)|Raspberry Pi Micro HDMI Male to HDMI Female Adapter (23cm) - White|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/613559/raspberry-pi-official-raspberry-pi-optical-usb-mouse-black-grey)|Raspberry Pi Official Raspberry Pi Optical USB Mouse - Black/Grey|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/613558/raspberry-pi-official-raspberry-pi-optical-usb-mouse-red-white)|Raspberry Pi Official Raspberry Pi Optical USB Mouse - Red/White|
