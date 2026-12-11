@@ -103,6 +103,12 @@
       "price": 39.99,
       "is_sale": false,
       "is_low": true
+    },
+    {
+      "date": "2026-12-11",
+      "price": 39.99,
+      "is_sale": false,
+      "is_low": true
     }
   ]
 }

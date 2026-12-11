@@ -109,6 +109,12 @@
       "price": 531954.0,
       "is_sale": false,
       "is_low": false
+    },
+    {
+      "date": "2026-12-11",
+      "price": 33.99,
+      "is_sale": false,
+      "is_low": true
     }
   ]
 }
