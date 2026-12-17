@@ -1,6 +1,6 @@
 ## Raspberry Pi Devices
 
-These are the prices at MicroCenter as of Dec 16 2026
+These are the prices at MicroCenter as of Dec 17 2026
 
 ### Raspberry Pi Boards
 
@@ -41,8 +41,8 @@ Key: *price* = in-store only / pickup.
 |*$4.99*|Buy In Store|[Link](https://www.microcenter.com/product/692333/raspberry-pi-pico-2-with-header)|Raspberry Pi Pico 2 with Header<br>Dual ARM Cortex M33 Processor<br>520KB RAM|
 |*$5.99*|Buy In Store|[Link](https://www.microcenter.com/product/650109/raspberry-pi-pico-wh-pico-wireless-with-headers-soldered)|Raspberry Pi Pico WH - Pico Wireless with Headers Soldered<br>RP2040 32-bit Cortex M0+ Dual Core Processor<br>264KB RAM|
 |*$5.99*|Buy In Store|[Link](https://www.microcenter.com/product/687384/raspberry-pi-pico-2-w)|Raspberry Pi Pico 2 W|
-|*$6.99*|Buy In Store|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/653129/raspberry-pi-pico-w-microcontroller)|Raspberry Pi Pico W|
+|~~$828996.00~~|Out of Stock|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
 
 ### Raspberry Pi 400/500 Kits
 
@@ -52,9 +52,9 @@ Key: *price* = in-store only / pickup.
 |*$89.99*|Buy In Store|[Link](https://www.microcenter.com/product/631204/raspberry-pi-400-personal-computer-kit)|Raspberry Pi 400 Personal Computer Kit<br>Broadcom BCM2711 Quad core Cortex-A72 (ARM v8) 64-bit SoC<br>4GB RAM<br>…|
 |$99.99|In Stock|[Link](https://www.microcenter.com/product/630737/raspberry-pi-400-personal-computer-kit--us-keyboard-layout)|Raspberry Pi 400 Personal Computer Kit|
 |$179.99|In Stock|[Link](https://www.microcenter.com/product/688716/raspberry-pi-500-unit-only)|Raspberry Pi 500 - Unit Only|
-|$199.99|In Stock|[Link](https://www.microcenter.com/product/688717/raspberry-pi-500-kit)|Raspberry Pi 500 Kit|
 |*$409.99*|Buy In Store|[Link](https://www.microcenter.com/product/699777/raspberry-pi-500-plus)|Raspberry Pi 500 PLUS<br>16GB LPDDR4X RAM<br>256GB SSD<br>…|
 |*$429.99*|Buy In Store|[Link](https://www.microcenter.com/product/699778/raspberry-pi-500-plus-kit)|Raspberry Pi 500 PLUS Kit|
+|~~$783910.00~~|Out of Stock|[Link](https://www.microcenter.com/product/688717/raspberry-pi-500-kit)|Raspberry Pi 500 Kit|
 
 ### Cameras
 
@@ -123,23 +123,22 @@ Key: *price* = in-store only / pickup.
 |*$4.99*|Buy In Store|[Link](https://www.microcenter.com/product/650108/raspberry-pi-pico-w)|Raspberry Pi Pico W<br>RP2040 32-bit Cortex M0+ Dual Core Processor<br>264KB RAM|
 |*$4.99*|Buy In Store|[Link](https://www.microcenter.com/product/692333/raspberry-pi-pico-2-with-header)|Raspberry Pi Pico 2 with Header<br>Dual ARM Cortex M33 Processor<br>520KB RAM|
 |*$5.99*|Buy In Store|[Link](https://www.microcenter.com/product/687384/raspberry-pi-pico-2-w)|Raspberry Pi Pico 2 W|
-|*$6.99*|Buy In Store|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
 |$6.99|In Stock|[Link](https://www.microcenter.com/product/690851/raspberry-pi-micro-hdmi-male-to-hdmi-female-adapter-(23cm)-white)|Raspberry Pi Micro HDMI Male to HDMI Female Adapter (23cm) - White|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/613559/raspberry-pi-official-raspberry-pi-optical-usb-mouse-black-grey)|Raspberry Pi Official Raspberry Pi Optical USB Mouse - Black/Grey|
-|$7.99|In Stock|[Link](https://www.microcenter.com/product/613558/raspberry-pi-official-raspberry-pi-optical-usb-mouse-red-white)|Raspberry Pi Official Raspberry Pi Optical USB Mouse - Red/White|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/613559/raspberry-pi-official-raspberry-pi-optical-usb-mouse-black-grey)|Raspberry Pi Official Raspberry Pi Optical USB Mouse - Black/Grey|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/613558/raspberry-pi-official-raspberry-pi-optical-usb-mouse-red-white)|Raspberry Pi Official Raspberry Pi Optical USB Mouse - Red/White|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/697848/raspberry-pi-mouse-2-(white))|Raspberry Pi Mouse 2 - (White)|
-|$7.99|In Stock|[Link](https://www.microcenter.com/product/608177/raspberry-pi-micro-hdmi-to-standard-hdmi-(a-m),-1m-cable)|Raspberry Pi Micro-HDMI to Standard HDMI (A/M), 1m cable|
+|$7.99|In Stock|[Link](https://www.microcenter.com/product/613558/raspberry-pi-official-raspberry-pi-optical-usb-mouse-red-white)|Raspberry Pi Official Raspberry Pi Optical USB Mouse - Red/White|
 |$7.99|In Stock|[Link](https://www.microcenter.com/product/653129/raspberry-pi-pico-w-microcontroller)|Raspberry Pi Pico W|
+|$7.99|In Stock|[Link](https://www.microcenter.com/product/608177/raspberry-pi-micro-hdmi-to-standard-hdmi-(a-m),-1m-cable)|Raspberry Pi Micro-HDMI to Standard HDMI (A/M), 1m cable|
 |*$9.99*|Buy In Store|[Link](https://www.microcenter.com/product/627907/raspberry-pi-ceramic-mug)|Raspberry Pi Ceramic Mug|
 |*$9.99*|Buy In Store|[Link](https://www.microcenter.com/product/704857/raspberry-pi-zero-(v13))|Raspberry Pi Zero (V1.3)|
 |$11.99|In Stock|[Link](https://www.microcenter.com/product/663804/raspberry-pi-debug-probe)|Raspberry Pi Debug Probe|
 |*$14.99*|Buy In Store|[Link](https://www.microcenter.com/product/697844/raspberry-pi-m2-hat-(compact))|Raspberry Pi M.2 HAT+ (Compact)|
 |$14.99|In Stock|[Link](https://www.microcenter.com/product/683363/raspberry-pi-usb-30-hub-usb-c)|Raspberry Pi USB 3.0 Hub USB C|
 |$16.99|In Stock|[Link](https://www.microcenter.com/product/613557/raspberry-pi-official-usb-keyboard-with-usb-hub-black-gray)|Raspberry Pi Official USB Keyboard with USB Hub - Black/Gray|
-|$16.99|In Stock|[Link](https://www.microcenter.com/product/613557/raspberry-pi-official-usb-keyboard-with-usb-hub-black-gray)|Raspberry Pi Official USB Keyboard with USB Hub - Black/Gray|
 |$16.99|In Stock|[Link](https://www.microcenter.com/product/613556/raspberry-pi-official-usb-keyboard-with-usb-hub-red-white)|Raspberry Pi Official USB Keyboard with USB Hub - Red/White|
+|$16.99|In Stock|[Link](https://www.microcenter.com/product/613557/raspberry-pi-official-usb-keyboard-with-usb-hub-black-gray)|Raspberry Pi Official USB Keyboard with USB Hub - Black/Gray|
 |$16.99|In Stock|[Link](https://www.microcenter.com/product/613556/raspberry-pi-official-usb-keyboard-with-usb-hub-red-white)|Raspberry Pi Official USB Keyboard with USB Hub - Red/White|
 |$24.99|In Stock|[Link](https://www.microcenter.com/product/671941/raspberry-pi-the-official-raspberry-pi-beginners-guide-how-to-use-your-new-computer)|Raspberry Pi The Official Raspberry Pi Beginner's Guide: How to use your new computer|
 |$29.99|In Stock|[Link](https://www.microcenter.com/product/631851/raspberry-pi-digiamp)|Raspberry Pi DigiAMP|
@@ -150,3 +149,4 @@ Key: *price* = in-store only / pickup.
 |$69.99|In Stock|[Link](https://www.microcenter.com/product/687346/raspberry-pi-ai-hat-plus-13-tops)|Raspberry Pi AI Hat Plus 13 TOPS|
 |$109.99|In Stock|[Link](https://www.microcenter.com/product/687348/raspberry-pi-ai-hat-26-tops)|Raspberry Pi AI Hat 26 Tops|
 |$188.99|In Stock|[Link](https://www.microcenter.com/product/705302/raspberry-pi-ai-hat-2)|Raspberry Pi AI HAT 2|
+|~~$828996.00~~|Out of Stock|[Link](https://www.microcenter.com/product/692334/raspberry-pi-pico-2w-with-header)|Raspberry Pi Pico 2W with Header|
