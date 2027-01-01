@@ -2539,6 +2539,12 @@
       "price": 7.99,
       "is_sale": false,
       "is_low": true
+    },
+    {
+      "date": "2027-01-01",
+      "price": 7.99,
+      "is_sale": false,
+      "is_low": true
     }
   ]
 }
