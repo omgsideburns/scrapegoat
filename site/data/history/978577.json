@@ -109,6 +109,12 @@
       "price": 188.99,
       "is_sale": false,
       "is_low": true
+    },
+    {
+      "date": "2027-01-02",
+      "price": 188.99,
+      "is_sale": false,
+      "is_low": true
     }
   ]
 }

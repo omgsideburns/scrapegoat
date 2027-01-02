@@ -1181,8 +1181,8 @@
     "name":"Raspberry Pi AI HAT 2",
     "url":"https:\/\/www.microcenter.com\/product\/705302\/raspberry-pi-ai-hat-2",
     "price":188.99,
-    "stock":"Buy In Store",
-    "availability":"In-Store Pickup",
+    "stock":"In Stock",
+    "availability":"Usually ships",
     "model":"Accessory",
     "memory_gb":null,
     "brand":"Raspberry Pi"

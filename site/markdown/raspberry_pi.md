@@ -1,6 +1,6 @@
 ## Raspberry Pi Devices
 
-These are the prices at MicroCenter as of Jan 1 2027
+These are the prices at MicroCenter as of Jan 2 2027
 
 ### Raspberry Pi Boards
 
@@ -149,4 +149,4 @@ Key: *price* = in-store only / pickup.
 |$54.99|In Stock|[Link](https://www.microcenter.com/product/622539/raspberry-pi-4-model-b-4gb-single-board-computer)|Raspberry Pi 4 4GB Board|
 |$69.99|In Stock|[Link](https://www.microcenter.com/product/687346/raspberry-pi-ai-hat-plus-13-tops)|Raspberry Pi AI Hat Plus 13 TOPS|
 |$109.99|In Stock|[Link](https://www.microcenter.com/product/687348/raspberry-pi-ai-hat-26-tops)|Raspberry Pi AI Hat 26 Tops|
-|*$188.99*|Buy In Store|[Link](https://www.microcenter.com/product/705302/raspberry-pi-ai-hat-2)|Raspberry Pi AI HAT 2|
+|$188.99|In Stock|[Link](https://www.microcenter.com/product/705302/raspberry-pi-ai-hat-2)|Raspberry Pi AI HAT 2|
